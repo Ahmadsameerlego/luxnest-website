@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LUXTNEST | Architecture & Interior Design Studio</title>
+  <meta name="description" content="Architecture, interiors and turnkey execution crafted around the way you live, work and experience space. Based in Cairo, Egypt.">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- =========================================================================
+       HEADER NAVIGATION
+       ========================================================================= -->
+  <header class="header">
+    <div class="container header-container">
+      <!-- Logo -->
+      <a href="index.html" class="logo-brand">
+        <svg class="logo-icon" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="50" cy="50" r="48" stroke="#F3EEE4" stroke-width="0.8" stroke-opacity="0.3" stroke-dasharray="3 3" />
+          <path d="M38 72 C38 48, 42 35, 48 20 C50 15, 54 18, 52 24 C48 35, 45 48, 45 70 C45 74, 38 76, 38 72 Z" fill="#F3EEE4"/>
+          <path d="M48 70 C48 45, 54 30, 60 15 C62 10, 66 14, 64 20 C58 35, 54 48, 54 68 C54 75, 62 70, 76 80 C80 83, 75 88, 70 85 C58 78, 48 78, 48 70 Z" fill="#F3EEE4"/>
+        </svg>
+        <div class="logo-text">
+          <span class="logo-name">LUXTNEST</span>
+          <span class="logo-sub" data-i18n="taglineEn">Architecture & Interior Studio</span>
+        </div>
+      </a>
+
+      <!-- Desktop Navigation Menu -->
+      <nav class="nav-menu">
+        <a href="index.html" class="nav-link active" data-i18n="navHome">Home</a>
+        <a href="about.html" class="nav-link" data-i18n="navAbout">About</a>
+        <a href="services.html" class="nav-link" data-i18n="navServices">Services</a>
+        <a href="projects.html" class="nav-link" data-i18n="navProjects">Projects</a>
+        <a href="contact.html" class="nav-link" data-i18n="navContact">Contact</a>
+      </nav>
+
+      <!-- Actions -->
+      <div class="header-actions">
+        <button class="lang-switch" id="langToggle" aria-label="Toggle Language">
+          <span class="lang-switch-text">AR</span>
+        </button>
+        <a href="contact.html" class="btn btn-primary" data-i18n="letsTalk">Let's Talk</a>
+        
+        <!-- Mobile Hamburger Toggle -->
+        <button class="hamburger" aria-label="Open Navigation Menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Overlay Menu -->
+  <div class="mobile-nav-overlay">
+    <div class="mobile-nav-links">
+      <a href="index.html" class="nav-link active" data-i18n="navHome">Home</a>
+      <a href="about.html" class="nav-link" data-i18n="navAbout">About</a>
+      <a href="services.html" class="nav-link" data-i18n="navServices">Services</a>
+      <a href="projects.html" class="nav-link" data-i18n="navProjects">Projects</a>
+      <a href="contact.html" class="nav-link" data-i18n="navContact">Contact</a>
+    </div>
+    <button class="lang-switch" id="langToggleMobile">
+      <span class="lang-switch-text">AR</span>
+    </button>
+  </div>
+
+  <!-- =========================================================================
+       HERO SECTION WITH ROTATING CIRCULAR BRAND SEAL
+       ========================================================================= -->
+  <section class="hero-home">
+    <div class="hero-bg">
+      <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&q=80&w=2000" alt="LUXTNEST Luxury Villa Architecture">
+    </div>
+    <div class="hero-overlay"></div>
+    <div class="hero-content container">
+
+      <!-- Circular Architectural Seal Badge -->
+      <div class="brand-seal-badge">
+        <svg viewBox="0 0 200 200" style="width: 100%; height: 100%;">
+          <defs>
+            <path id="textCircleHero" d="M 100, 100 m -78, 0 a 78,78 0 1,1 156,0 a 78,78 0 1,1 -156,0" />
+          </defs>
+          <circle cx="100" cy="100" r="92" stroke="#F3EEE4" stroke-width="1" stroke-opacity="0.35" fill="none" />
+          <text fill="#F3EEE4" font-size="9" letter-spacing="4" font-weight="300">
+            <textPath href="#textCircleHero" startOffset="0%">
+              ARCHITECTURE - INTERIOR DESIGN - DECORATIONS -
+            </textPath>
+          </text>
+          <g transform="translate(50, 50) scale(1.0)">
+            <path d="M38 72 C38 48, 42 35, 48 20 C50 15, 54 18, 52 24 C48 35, 45 48, 45 70 C45 74, 38 76, 38 72 Z" fill="#F3EEE4"/>
+            <path d="M48 70 C48 45, 54 30, 60 15 C62 10, 66 14, 64 20 C58 35, 54 48, 54 68 C54 75, 62 70, 76 80 C80 83, 75 88, 70 85 C58 78, 48 78, 48 70 Z" fill="#F3EEE4"/>
+          </g>
+        </svg>
+      </div>
+
+      <h1 class="hero-title" data-en="Spaces Designed&#10;to Be Remembered." data-ar="مساحات صُممت&#10;لتسكن الذاكرة.">
+        Spaces Designed<br>to Be Remembered.
+      </h1>
+      <p class="hero-subtext" data-en="Architecture, interiors and turnkey execution crafted around the way you live, work and experience space." data-ar="عمارة، وتصاميم داخلية، وتنفيذ متكامل يُصاغ حول طريقة عيشك، وعملك، وتفاعلك مع المكان.">
+        Architecture, interiors and turnkey execution crafted around the way you live, work and experience space.
+      </p>
+      <div class="hero-ctas">
+        <a href="projects.html" class="btn btn-primary" data-i18n="exploreProjects">Explore Our Projects</a>
+        <a href="contact.html" class="btn btn-outline" data-i18n="startProject">Start a Project</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================================
+       SECTION: INTRO (WHO WE ARE)
+       ========================================================================= -->
+  <section class="section">
+    <div class="container">
+      <div class="intro-grid">
+        <div class="intro-image-wrapper">
+          <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&q=80&w=1200" alt="LUXTNEST Studio Philosophy">
+        </div>
+        <div>
+          <span class="badge-tag" data-i18n="whoWeAre">WHO WE ARE</span>
+          <h2 class="intro-content-heading" data-en="Architecture with intention.&#10;Interiors with identity." data-ar="عمارة برؤية هادفة.&#10;وتصاميم ذات هوية فريدة.">
+            Architecture with intention.<br>Interiors with identity.
+          </h2>
+          <p class="intro-content-text" data-i18n="introDesc">
+            LUXTNEST is a premier architecture, interior design, and turnkey contracting studio based in Cairo. We translate bold vision into liveable architectural luxury.
+          </p>
+          <a href="about.html" class="btn btn-text" data-i18n="viewOurStory">
+            View Our Story →
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================================
+       SECTION: CEO SPOTLIGHT (NADA MAHMOUD)
+       ========================================================================= -->
+  <section class="section" style="padding-top: 0;">
+    <div class="container">
+      <div style="background: linear-gradient(135deg, var(--bg-card) 0%, var(--bg-secondary) 100%); border: 1px solid var(--border-burgundy); border-radius: var(--radius-sm); padding: 3.5rem 3rem;">
+        <div class="intro-grid">
+          <div class="intro-image-wrapper" style="height: 420px;">
+            <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&q=80&w=1000" alt="Arch. Nada Mahmoud - CEO & Founder">
+          </div>
+          <div>
+            <span class="badge-tag" data-i18n="ceoStatementTag">CEO & FOUNDER VISION</span>
+            <h2 style="font-family: var(--font-serif); font-size: Clamp(1.6rem, 2.5vw, 2.2rem); color: var(--brand-cream); font-style: italic; line-height: 1.35; margin-bottom: 1.5rem;"
+                data-en="&ldquo;Architecture is not merely about constructing walls; it is about sculpting human experiences and creating spaces that inspire for generations.&rdquo;"
+                data-ar="&ldquo;العمارة ليست مجرد تشييد للجدران؛ بل هي صياغة لتجارب إنسانية فريدة وابتكار مساحات تُلهم وتدوم للأجيال.&rdquo;">
+              &ldquo;Architecture is not merely about constructing walls; it is about sculpting human experiences and creating spaces that inspire for generations.&rdquo;
+            </h2>
+
+            <div style="margin-bottom: 1.25rem;">
+              <h3 style="font-size: 1.5rem; color: var(--brand-cream); font-weight: 600;" data-en="Arch. Nada Mahmoud" data-ar="م. ندا محمود">Arch. Nada Mahmoud</h3>
+              <p style="color: var(--accent-gold); font-size: 0.9rem; text-transform: uppercase; letter-spacing: 0.1em;" data-en="Chief Executive Officer & Founder" data-ar="الرئيس التنفيذي والمؤسس">Chief Executive Officer & Founder</p>
+            </div>
+
+            <a href="about.html" class="btn btn-outline" style="padding: 0.8rem 1.6rem; font-size: 0.8rem;" data-en="Read Full Leadership Story" data-ar="اقرأ قصة القيادة الكاملة">
+              Read Full Leadership Story →
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================================
+       SECTION: SERVICES
+       ========================================================================= -->
+  <section class="section" style="background: var(--bg-secondary); border-top: 1px solid var(--border-dark); border-bottom: 1px solid var(--border-dark);">
+    <div class="container">
+      <div class="section-header">
+        <span class="badge-tag" data-i18n="ourServices">OUR SERVICES</span>
+        <h2 class="section-title" data-en="Crafted Spatial Discipline" data-ar="تخصصات هندسية متكاملة">Crafted Spatial Discipline</h2>
+        <p class="section-subtitle" data-i18n="servicesSubtitle">Comprehensive spatial solutions, from blank site to final styling.</p>
+      </div>
+
+      <div class="services-grid">
+        <!-- 01 -->
+        <a href="services.html#architectural-design" class="service-card">
+          <div>
+            <div class="service-num">01</div>
+            <h3 class="service-title" data-en="Architectural Design" data-ar="التصميم المعماري">Architectural Design</h3>
+            <p class="service-desc" data-en="Distinctive architectural statements tailored to environment, light, and lifestyle." data-ar="بصمات معمارية فريدة متناغمة مع البيئة والضوء وطبيعة الحياة.">
+              Distinctive architectural statements tailored to environment, light, and lifestyle.
+            </p>
+          </div>
+          <div class="service-arrow">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </div>
+        </a>
+
+        <!-- 02 -->
+        <a href="services.html#interior-design" class="service-card">
+          <div>
+            <div class="service-num">02</div>
+            <h3 class="service-title" data-en="Interior Design" data-ar="التصميم الداخلي">Interior Design</h3>
+            <p class="service-desc" data-en="Bespoke furniture concepts, lighting choreography, and curated materials." data-ar="تصاميم داخلية تُصاغ حول شخصيتك وتناغم المواد والإضاءة.">
+              Bespoke furniture concepts, lighting choreography, and curated materials.
+            </p>
+          </div>
+          <div class="service-arrow">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </div>
+        </a>
+
+        <!-- 03 -->
+        <a href="services.html#decoration-finishing" class="service-card">
+          <div>
+            <div class="service-num">03</div>
+            <h3 class="service-title" data-en="Decoration & Finishing" data-ar="الديكور والتشطيبات">Decoration & Finishing</h3>
+            <p class="service-desc" data-en="Immaculate execution of fine marble, custom woodwork, and textures." data-ar="تنفيذ دقيق للرخام الفاخر والأعمال الخشبية والديكورات الجدارية.">
+              Immaculate execution of fine marble, custom woodwork, and textures.
+            </p>
+          </div>
+          <div class="service-arrow">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </div>
+        </a>
+
+        <!-- 04 -->
+        <a href="services.html#turnkey-projects" class="service-card">
+          <div>
+            <div class="service-num">04</div>
+            <h3 class="service-title" data-en="Turnkey Projects" data-ar="مشاريع التسليم على المفتاح">Turnkey Projects</h3>
+            <p class="service-desc" data-en="Single-point responsibility from empty shell to keys in hand." data-ar="مسؤولية شاملة ومباشرة من الطوب الأحمر حتى تسليم المفتاح.">
+              Single-point responsibility from empty shell to keys in hand.
+            </p>
+          </div>
+          <div class="service-arrow">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================================
+       SECTION: FEATURED PROJECTS
+       ========================================================================= -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header" style="display: flex; align-items: flex-end; justify-content: space-between; flex-wrap: wrap; gap: 2rem;">
+        <div>
+          <span class="badge-tag" data-i18n="featuredProjectsTitle">FEATURED PROJECTS</span>
+          <h2 class="section-title" data-en="Selected Architecture & Interiors" data-ar="أبرز الأعمال والمشاريع المنفذة">Selected Architecture & Interiors</h2>
+        </div>
+        <a href="projects.html" class="btn btn-outline" data-i18n="viewAllProjects">View All Projects</a>
+      </div>
+
+      <div class="projects-grid-home">
+        <!-- Project 1 -->
+        <a href="project-details.html?id=villa-noura" class="project-card">
+          <div class="project-card-image">
+            <img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&q=80&w=1000" alt="Villa Noura">
+          </div>
+          <div class="project-card-info">
+            <div>
+              <h3 class="project-card-name" data-en="Villa Noura" data-ar="فيلا نورا">Villa Noura</h3>
+              <div class="project-card-meta">
+                <span data-en="Residential" data-ar="سكني">Residential</span>
+                <span data-en="New Cairo" data-ar="القاهرة الجديدة">New Cairo</span>
+              </div>
+            </div>
+            <span class="project-card-year">2025</span>
+          </div>
+        </a>
+
+        <!-- Project 2 -->
+        <a href="project-details.html?id=modern-residence" class="project-card">
+          <div class="project-card-image">
+            <img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&q=80&w=1000" alt="Modern Residence">
+          </div>
+          <div class="project-card-info">
+            <div>
+              <h3 class="project-card-name" data-en="Modern Residence" data-ar="المنزل العصري">Modern Residence</h3>
+              <div class="project-card-meta">
+                <span data-en="Residential" data-ar="سكني">Residential</span>
+                <span data-en="New Cairo" data-ar="القاهرة الجديدة">New Cairo</span>
+              </div>
+            </div>
+            <span class="project-card-year">2024</span>
+          </div>
+        </a>
+
+        <!-- Project 3 -->
+        <a href="project-details.html?id=the-residence-mansoura" class="project-card">
+          <div class="project-card-image">
+            <img src="https://images.unsplash.com/photo-1600585154526-990dced4db0d?auto=format&fit=crop&q=80&w=1000" alt="The Residence">
+          </div>
+          <div class="project-card-info">
+            <div>
+              <h3 class="project-card-name" data-en="The Residence" data-ar="ذا ريزيدنس المنصورة">The Residence</h3>
+              <div class="project-card-meta">
+                <span data-en="Luxury Residential" data-ar="سكني فاخر جداً">Luxury Residential</span>
+                <span data-en="Mansoura" data-ar="المنصورة">Mansoura</span>
+              </div>
+            </div>
+            <span class="project-card-year">2024</span>
+          </div>
+        </a>
+
+        <!-- Project 4 -->
+        <a href="project-details.html?id=nest-office" class="project-card">
+          <div class="project-card-image">
+            <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&q=80&w=1000" alt="NEST Office HQ">
+          </div>
+          <div class="project-card-info">
+            <div>
+              <h3 class="project-card-name" data-en="NEST Office HQ" data-ar="مقر شركة نيست">NEST Office HQ</h3>
+              <div class="project-card-meta">
+                <span data-en="Commercial" data-ar="تجاري وإداري">Commercial</span>
+                <span data-en="Cairo" data-ar="القاهرة">Cairo</span>
+              </div>
+            </div>
+            <span class="project-card-year">2025</span>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================================
+       SECTION: PROCESS
+       ========================================================================= -->
+  <section class="section" style="background: var(--bg-secondary); border-top: 1px solid var(--border-dark); border-bottom: 1px solid var(--border-dark);">
+    <div class="container">
+      <div class="section-header">
+        <span class="badge-tag" data-i18n="ourProcessTitle">OUR PROCESS</span>
+        <h2 class="section-title" data-en="From Vision to Reality" data-ar="رحلة تحويل الرؤية إلى واقع">From Vision to Reality</h2>
+        <p class="section-subtitle" data-i18n="processSub">How we guide your journey from initial concept to key handover.</p>
+      </div>
+
+      <div class="process-grid">
+        <div class="process-card">
+          <div class="process-step-num">01</div>
+          <h3 class="process-step-title" data-en="Discover" data-ar="الاكتشاف والدراسة">Discover</h3>
+          <p class="process-step-desc" data-en="Understanding client vision, lifestyle, site conditions & project scope." data-ar="فهم رؤية العميل، أسلوب حياته، طبيعة الموقع، والمتطلبات الهندسية.">
+            Understanding client vision, lifestyle, site conditions & project scope.
+          </p>
+        </div>
+
+        <div class="process-card">
+          <div class="process-step-num">02</div>
+          <h3 class="process-step-title" data-en="Design" data-ar="التصميم والرؤية">Design</h3>
+          <p class="process-step-desc" data-en="Crafting spatial plans, 3D renderings, material selection & budget modeling." data-ar="إعداد المخططات المعمارية، الصور ثلاثية الأبعاد 3D، ولوحات المواد والميزانية.">
+            Crafting spatial plans, 3D renderings, material selection & budget modeling.
+          </p>
+        </div>
+
+        <div class="process-card">
+          <div class="process-step-num">03</div>
+          <h3 class="process-step-title" data-en="Build" data-ar="التنفيذ والبناء">Build</h3>
+          <p class="process-step-desc" data-en="Engineering site execution, contractor management, procurement & quality control." data-ar="الإشراف الهندسي الميداني، إدارة التوريدات، وجودة التشطيب في الموقع.">
+            Engineering site execution, contractor management, procurement & quality control.
+          </p>
+        </div>
+
+        <div class="process-card">
+          <div class="process-step-num">04</div>
+          <h3 class="process-step-title" data-en="Deliver" data-ar="التسليم والديكور">Deliver</h3>
+          <p class="process-step-desc" data-en="Final inspection, furniture placement, styling, and key handover." data-ar="المعاينة النهائية، تنسيق الفرش والديكور، وتسليم المفتاح بالكامل.">
+            Final inspection, furniture placement, styling, and key handover.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================================
+       SECTION: ANIMATED NUMBERS
+       ========================================================================= -->
+  <section class="section stats-section">
+    <div class="container">
+      <div class="stats-grid">
+        <div class="stat-item">
+          <div class="stat-number" data-target="50" data-suffix="+">0</div>
+          <div class="stat-label" data-en="Projects Completed" data-ar="مشروع منجز">Projects Completed</div>
+        </div>
+
+        <div class="stat-item">
+          <div class="stat-number" data-target="8" data-suffix="+">0</div>
+          <div class="stat-label" data-en="Years of Experience" data-ar="سنوات خبرة">Years of Experience</div>
+        </div>
+
+        <div class="stat-item">
+          <div class="stat-number" data-target="35" data-suffix="+">0</div>
+          <div class="stat-label" data-en="Completed Spaces" data-ar="مساحة راقية">Completed Spaces</div>
+        </div>
+
+        <div class="stat-item">
+          <div class="stat-number" data-target="15" data-suffix="+">0</div>
+          <div class="stat-label" data-en="Professional Team" data-ar="خبير ومتخصص">Professional Team</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================================
+       SECTION: CTA BANNER
+       ========================================================================= -->
+  <section class="section">
+    <div class="container">
+      <div class="cta-banner">
+        <h2 class="cta-title" data-i18n="ctaSectionTitle">Let's create a space that feels like yours.</h2>
+        <a href="contact.html" class="btn btn-primary" data-i18n="ctaSectionBtn">Start a Conversation</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================================
+       FOOTER
+       ========================================================================= -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="index.html" class="logo-brand">
+            <svg class="logo-icon" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="50" cy="50" r="48" stroke="#F3EEE4" stroke-width="0.8" stroke-opacity="0.3" stroke-dasharray="3 3" />
+              <path d="M38 72 C38 48, 42 35, 48 20 C50 15, 54 18, 52 24 C48 35, 45 48, 45 70 C45 74, 38 76, 38 72 Z" fill="#F3EEE4"/>
+              <path d="M48 70 C48 45, 54 30, 60 15 C62 10, 66 14, 64 20 C58 35, 54 48, 54 68 C54 75, 62 70, 76 80 C80 83, 75 88, 70 85 C58 78, 48 78, 48 70 Z" fill="#F3EEE4"/>
+            </svg>
+            <div class="logo-text">
+              <span class="logo-name">LUXTNEST</span>
+              <span class="logo-sub">Architecture & Interior Studio</span>
+            </div>
+          </a>
+          <p class="footer-brand-desc" data-i18n="footerDesc">
+            Architecture, interiors and turnkey execution crafted around the way you live, work and experience space.
+          </p>
+        </div>
+
+        <div>
+          <h4 class="footer-title" data-i18n="quickLinks">Quick Links</h4>
+          <div class="footer-links">
+            <a href="index.html" data-i18n="navHome">Home</a>
+            <a href="about.html" data-i18n="navAbout">About</a>
+            <a href="services.html" data-i18n="navServices">Services</a>
+            <a href="projects.html" data-i18n="navProjects">Projects</a>
+            <a href="contact.html" data-i18n="navContact">Contact</a>
+          </div>
+        </div>
+
+        <div>
+          <h4 class="footer-title" data-i18n="ourServices">Services</h4>
+          <div class="footer-links">
+            <a href="services.html#architectural-design" data-en="Architectural Design" data-ar="التصميم المعماري">Architectural Design</a>
+            <a href="services.html#interior-design" data-en="Interior Design" data-ar="التصميم الداخلي">Interior Design</a>
+            <a href="services.html#decoration-finishing" data-en="Decoration & Finishing" data-ar="الديكور والتشطيبات">Decoration & Finishing</a>
+            <a href="services.html#turnkey-projects" data-en="Turnkey Projects" data-ar="مشاريع التسليم على المفتاح">Turnkey Projects</a>
+          </div>
+        </div>
+
+        <div>
+          <h4 class="footer-title" data-i18n="contactInfo">Contact Info</h4>
+          <div class="footer-links">
+            <span style="color: var(--text-secondary);" data-en="Plot 142, Choueifat Zone, New Cairo" data-ar="قطعة ١٤٢، منطقة الشويفات، القاهرة الجديدة">Plot 142, Choueifat Zone, New Cairo</span>
+            <a href="tel:+201008924710">+20 100 892 4710</a>
+            <a href="mailto:contact@luxtnest.com">contact@luxtnest.com</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; 2026 LUXTNEST. <span data-i18n="rightsReserved">All Rights Reserved.</span></span>
+        <div style="display: flex; gap: 1.5rem;">
+          <a href="#" style="color: var(--text-muted);">Instagram</a>
+          <a href="#" style="color: var(--text-muted);">LinkedIn</a>
+          <a href="#" style="color: var(--text-muted);">Pinterest</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
